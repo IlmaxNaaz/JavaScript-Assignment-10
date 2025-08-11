@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Interest Calculator</title>
+    <script>
+        function calculate(){
+            var amount, time, rate, simple_interest;
+            amount = parseFloat(document.frm.t1.value);
+            rate = parseFloat(document.frm.t2.value);
+            time = parseFloat(document.frm.t3.value);
+            simple_interest = (amount * rate * time)/100;
+            document.frm.t4.value = simple_interest;
+        }
+    </script>
+</head>
+<body>
+    <h1>Simple Interest Calculator</h1>
+    <form name="frm">
+        <table>
+            <tr>
+                <td>Amount</td>
+                <td><input type="number" name="t1" min="0"></td>
+            </tr>
+            <tr>
+                <td>Rate</td>
+                <td>
+                    <input type="number" name="t2" min="0">
+                </td>
+            </tr>
+            <tr>
+                <td>Time</td>
+                <td><input type="number" name="t3" min="0"></td>
+            </tr>
+            <tr>
+                <td>Simple Interest</td>
+                <td><input type="number" name="t4" min="0"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><input type="button" name="t5" value="Calculate" onclick="calculate()"></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
